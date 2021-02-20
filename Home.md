@@ -1,5 +1,5 @@
 # Authors
-* Pedro Sousa Lacerda <pslacerda@gmail.com>
+* Pedro Sousa Lacerda - <pslacerda@gmail.com>
 * Marcelo Santos Castilho
 
 
