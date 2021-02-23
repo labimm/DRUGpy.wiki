@@ -69,31 +69,7 @@ SEE:
 </a><div class="command"><a name="plugin-commons-command-fo2">
 
 
-</a><a name="plugin-commons-command-bsia">
-
-<h3>bsia</h3>
-
-<pre>
-Bind site identity analysis.
-
-
-Compute the coefficient between aminoacids ids nearby two selections.
-
-OPTIONS
-    sel1        Selection or object 1.
-    sel2        Selection or object 2.
-    polymer1    protein of sel1.
-    polymer2    protein of sel2.
-    radius      Radius to look for nearby aminoacids.
-    method      'overlap' or 'sorensen–dice'
-
-EXAMPLES
-    nearby_aminoacids_similarity *CS.000_*, *CS.002_*, radius=4
-    nearby_aminoacids_similarity *D.001*, *D.002*, polymer1='obj1', polymer2='obj2'
-    nearby_aminoacids_similarity 6y84.Bs.001, 6y84.B.004, method=sorensen-dice
-
-</pre>
-</a></div><a name="plugin-commons-command-bsia">
+</a></a></div><a name="plugin-commons-command-bsia">
 
 </a></div><a name="plugin-commons-command-bsia">
 
